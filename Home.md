@@ -1,2 +1,2 @@
-**#Haunted Houses# **
+# Haunted Houses #
 
